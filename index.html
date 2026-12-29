@@ -117,25 +117,162 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="hero">
  <div class="serie">RiskMathics · Diplomado · RiskMathics Financial Institute</div>
  <h1>Global Markets: Strategy, Trading &amp; Post-Trade</h1>
- 
+ <div class="subt">De la tesis de inversión a la liquidación de la operación</div>
  <div class="chips">
   <span class="chip">112 sesiones</span>
   <span class="chip">Inicia 19 Abr 2027</span>
   <span class="chip">Virtual Live</span>
   <span class="chip">MXN $85,000 + TAX</span>
  </div>
- <div class="hero-ctas"><a class="btn btn-primary" href="#rm-enroll">Inscríbete</a><a class="btn btn-ghost" href="#programa">Ver detalles</a></div>
+ <div class="hero-ctas"><a class="btn btn-primary" href="#rm-enroll">Inscríbete</a><a class="btn btn-ghost" href="#temario">Ver el temario</a></div>
 </header>
 
+<style>
+/* Contenido del programa: usa las variables de color de esta pagina */
+.rmt-p{max-width:760px;margin:20px 0 0;font-size:17.5px}
+.rmt-alt{background:var(--bg)}
+ol.rmt-cap{list-style:none;counter-reset:c;display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin-top:22px}
+ol.rmt-cap li{counter-increment:c;position:relative;padding:17px 0 17px 44px;border-bottom:1px solid var(--rule);font-size:16px;line-height:1.6}
+ol.rmt-cap li::before{content:counter(c);position:absolute;left:0;top:15px;font-family:'Poppins',Arial,sans-serif;font-weight:700;font-size:18px;color:var(--acc)}
+.rmt-mods{margin-top:34px;border-bottom:1px solid var(--rule)}
+.rmt-mod{display:grid;grid-template-columns:300px 1fr;gap:8px 44px;padding:26px 0;border-top:1px solid var(--rule)}
+.rmt-mod h3{font-size:18px;font-weight:700;color:var(--title);line-height:1.35}
+.rmt-mod h3 span{display:block;font-size:12px;font-weight:600;color:var(--acc);letter-spacing:.6px;margin-bottom:5px}
+.rmt-mod h4{font-family:'Poppins',Arial,sans-serif;font-size:13.5px;font-weight:600;color:var(--accB);margin:0 0 4px}
+.rmt-mod ul+h4{margin-top:18px}
+ul.rmt-l{list-style:none}
+ul.rmt-l li{position:relative;padding:5px 0 5px 20px;font-size:16px;line-height:1.55}
+ul.rmt-l li::before{content:"";position:absolute;left:0;top:15px;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+ul.rmt-aud{display:grid;grid-template-columns:1fr 1fr;gap:2px 44px;margin-top:22px}
+ul.rmt-aud li{padding:9px 0 9px 20px}
+ul.rmt-aud li::before{top:19px}
+dl.rmt-dat{margin-top:30px;border-top:1px solid var(--rule)}
+dl.rmt-dat div{display:grid;grid-template-columns:200px 1fr;gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--rule)}
+dl.rmt-dat dt{font-family:'Poppins',Arial,sans-serif;font-size:13.5px;font-weight:600;color:var(--title);line-height:1.8}
+dl.rmt-dat dd{font-size:16px;line-height:1.6}
+.rmt-faq{display:grid;grid-template-columns:1fr 1fr;gap:30px 44px;margin-top:28px}
+.rmt-faq h3{font-size:16px;font-weight:600;color:var(--title);line-height:1.4;margin-bottom:6px}
+.rmt-faq p{font-size:16px;line-height:1.65}
+.rmt-faq a{color:var(--accB)}
+#formato .f .n{text-wrap:balance}
+@media(min-width:761px){#formato .f .n{font-size:18px}}
+@media(max-width:760px){
+ ol.rmt-cap,ul.rmt-aud,.rmt-faq{grid-template-columns:1fr}
+ .rmt-faq{gap:24px}
+ .rmt-mod{grid-template-columns:1fr;gap:10px;padding:24px 0}
+ dl.rmt-dat div{grid-template-columns:1fr;gap:0}
+}
+</style>
 <section class="sec" id="programa"><div class="wrap">
- <div class="kicker">El programa</div><h2 class="sec-title">Ficha del programa.</h2><p class="sec-sub">Diplomado de RiskMathics Financial Institute en formato Virtual Live. Regístrate y recibe el temario completo por correo; un asesor te contacta el mismo día.</p>
+ <div class="kicker">El programa</div><h2 class="sec-title">Una operación de mercado, de principio a fin</h2>
+ <p class="rmt-p">Estrategia, trading y post-trade forman una sola cadena. El costo del colateral y el riesgo de liquidación ya entran en el precio, y la calidad de la ejecución decide cuánto queda de una buena idea. Desde mayo de 2024, además, Estados Unidos, Canadá y México liquidan las acciones en T+1: hay un día menos para corregir errores.</p>
+ <p class="rmt-p">Este diplomado recorre el ciclo de vida de una operación en renta fija, divisas, renta variable y derivados: cómo se construye la tesis, cómo se ejecuta y se administra la posición, y cómo se confirma, compensa, liquida y reporta. Está diseñado para que front, middle y back office hablen el mismo lenguaje.</p>
+</div></section>
+
+<section class="sec" id="capacidades"><div class="wrap">
+ <h2 class="sec-title">Lo que vas a saber hacer</h2>
+ <ol class="rmt-cap">
+  <li>Construir una tesis de inversión a partir de la lectura macro, las curvas, el carry y el valor relativo.</li>
+  <li>Decidir cómo ejecutar una orden según la microestructura del mercado y medir su costo de transacción.</li>
+  <li>Gestionar posiciones en renta fija, divisas, renta variable y derivados.</li>
+  <li>Seguir una operación por su confirmación, compensación en cámara central, liquidación, custodia y colateral.</li>
+  <li>Incorporar los riesgos de mercado, contraparte y liquidez a las decisiones de la mesa.</li>
+  <li>Reconocer las obligaciones de compensación, reporte y liquidación que aplican a cada operación.</li>
+ </ol>
+</div></section>
+
+<section class="sec rmt-alt" id="temario"><div class="wrap">
+ <div class="kicker">Temario preliminar</div><h2 class="sec-title">Seis áreas de estudio</h2><p class="sec-sub">Esta es la versión preliminar. Las áreas, su orden y las sesiones de cada una se confirman en la versión definitiva.</p>
+ <div class="rmt-mods">
+  <article class="rmt-mod"><h3><span>Área 1</span>Estrategia</h3><div>
+  <ul class="rmt-l">
+   <li>Lectura del entorno macroeconómico</li>
+   <li>Curvas de rendimiento</li>
+   <li>Estrategias de carry</li>
+   <li>Estrategias de valor relativo</li>
+   <li>Construcción de la tesis de inversión</li>
+  </ul>
+  </div></article>
+  <article class="rmt-mod"><h3><span>Área 2</span>Trading y ejecución</h3><div>
+  <ul class="rmt-l">
+   <li>Microestructura de mercado</li>
+   <li>Ejecución algorítmica</li>
+   <li>Costo de transacción y slippage</li>
+   <li>Gestión de posiciones</li>
+  </ul>
+  </div></article>
+  <article class="rmt-mod"><h3><span>Área 3</span>Post-trade</h3><div>
+  <ul class="rmt-l">
+   <li>Confirmación de operaciones</li>
+   <li>Compensación en cámaras centrales</li>
+   <li>Liquidación en T+1</li>
+   <li>Custodia de valores</li>
+   <li>Administración de colateral</li>
+  </ul>
+  </div></article>
+  <article class="rmt-mod"><h3><span>Área 4</span>Riesgo en la mesa</h3><div>
+  <ul class="rmt-l">
+   <li>Riesgo de mercado</li>
+   <li>Riesgo de contraparte</li>
+   <li>Riesgo de liquidez</li>
+   <li>El riesgo dentro de la decisión de trading</li>
+  </ul>
+  </div></article>
+  <article class="rmt-mod"><h3><span>Área 5</span>Regulación</h3><div>
+  <ul class="rmt-l">
+   <li>Compensación obligatoria de derivados</li>
+   <li>Reporte de operaciones</li>
+   <li>Disciplina de liquidación y fallos en la entrega</li>
+  </ul>
+  </div></article>
+  <article class="rmt-mod"><h3><span>Área 6</span>El ciclo completo por clase de activo</h3><div>
+  <ul class="rmt-l">
+   <li>Renta fija</li>
+   <li>Divisas</li>
+   <li>Renta variable</li>
+   <li>Derivados</li>
+  </ul>
+  </div></article>
+ </div>
+</div></section>
+
+<section class="sec" id="audiencia"><div class="wrap">
+ <h2 class="sec-title">Para quién es</h2><p class="sec-sub">Te sirve si trabajas en alguna de estas funciones.</p>
+  <ul class="rmt-l rmt-aud">
+   <li>Operación y trading de renta fija, divisas, renta variable y derivados en bancos y casas de bolsa</li>
+   <li>Gestión de portafolios y estrategia de inversión en asset managers, AFOREs y aseguradoras</li>
+   <li>Operaciones, liquidación y custodia</li>
+   <li>Riesgo de mercado, contraparte y liquidez</li>
+   <li>Estructuración y ventas institucionales</li>
+   <li>Tesorería de bancos y corporativos con exposición a mercados globales</li>
+   <li>Cumplimiento y auditoría de la actividad de trading</li>
+  </ul>
+</div></section>
+
+<section class="sec rmt-alt" id="formato"><div class="wrap">
+ <h2 class="sec-title">Formato, fechas e inversión</h2><p class="sec-sub">Diplomado de RiskMathics Financial Institute en formato Virtual Live. Regístrate y un asesor te contacta el mismo día.</p>
  <div class="ficha">
   <div class="f"><div class="n">112</div><div class="l">Sesiones en vivo</div></div>
   <div class="f"><div class="n">280</div><div class="l">Horas totales</div></div>
   <div class="f"><div class="n">19 Abr</div><div class="l">Inicio · 2027</div></div>
   <div class="f"><div class="n">MXN $85,000 + TAX</div><div class="l">Inversión</div></div>
  </div>
- 
+ <dl class="rmt-dat">
+  <div><dt>Inicio</dt><dd>Lunes 19 de abril de 2027</dd></div>
+  <div><dt>Duración de cada sesión</dt><dd>2.5 horas en promedio</dd></div>
+  <div><dt>Modalidad</dt><dd>Virtual Live: sesiones en vivo, en línea</dd></div>
+  <div><dt>Días y horario</dt><dd>Por confirmar con tu asesor</dd></div>
+ </dl>
+</div></section>
+
+<section class="sec" id="preguntas"><div class="wrap">
+ <h2 class="sec-title">Preguntas frecuentes</h2>
+ <div class="rmt-faq">
+  <div><h3>¿Es solo para traders?</h3><p>No. También está pensado para operaciones y custodia, riesgos, tesorería, ventas institucionales, cumplimiento y auditoría.</p></div>
+  <div><h3>¿Este temario es el definitivo?</h3><p>Es una versión preliminar. Las áreas, su orden y las sesiones de cada una se confirman en la versión definitiva.</p></div>
+  <div><h3>¿Cómo puedo pagar?</h3><p>Con PayPal o con tarjeta vía Stripe, desde la sección de inscripción de esta página. Con PayPal hay meses sin intereses disponibles.</p></div>
+  <div><h3>¿Se puede impartir en mi institución?</h3><p>Sí. En el <a href="#rm-incompany">bloque in-company</a> agendas 20 minutos con desarrollo de negocio para definir fechas, formato y propuesta económica para tu equipo.</p></div>
+ </div>
 </div></section>
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css">
@@ -156,7 +293,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <div style="color:#0D8A8A;letter-spacing:3px;font-size:10.5px;font-weight:500;">INSCRIPCIÓN · CUPO LIMITADO</div>
  <h2 style="font-size:26px;margin:16px 0 0;font-weight:600;line-height:1.25;letter-spacing:.3px;">Asegura tu lugar</h2>
  <div style="width:50px;height:2px;background:#0D8A8A;margin:18px auto;"></div>
- <p style="color:#c2cee0;font-size:15px;margin:0;font-family:'Lora',Georgia,serif;font-style:italic;">Déjanos tus datos y verifica tu correo,<br>y recibe el temario completo. Sin compromiso.</p>
+ <p style="color:#c2cee0;font-size:15px;margin:0;font-family:'Lora',Georgia,serif;font-style:italic;">Déjanos tus datos y verifica tu correo;<br>un asesor te contacta el mismo día. Sin compromiso.</p>
  </div>
  <div style="background:#ffffff;color:#1b2430;border-radius:6px;padding:44px 42px;border:1px solid rgba(255,255,255,.14);box-shadow:0 2px 24px rgba(0,0,0,.16);">
  <form id="rm-lead" onsubmit="return rmSubmit(event)" style="display:grid;gap:22px;">
